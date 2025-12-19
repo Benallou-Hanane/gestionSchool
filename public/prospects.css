@@ -1,0 +1,281 @@
+body{
+  font-family: Arial, sans-serif;
+  background:#f4f6f9;
+}
+
+/* BUTTON */
+.add-btn{
+  background:#2563eb;
+  color:#fff;
+  padding:10px 15px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+/* TABLE */
+table{
+  width:100%;
+  margin-top:20px;
+  border-collapse:collapse;
+  background:#fff;
+}
+th,td{
+  padding:10px;
+  border-bottom:1px solid #ddd;
+}
+
+/* MODAL */
+.modal{
+  position:fixed;
+  top:0;left:0;
+  width:100%;height:100%;
+  background:rgba(0,0,0,.5);
+  display:none;
+  justify-content:center;
+  align-items:center;
+}
+
+.modal-content{
+  background:#fff;
+  padding:20px;
+  width:400px;
+  border-radius:8px;
+}
+
+.modal-content h3{
+  margin-bottom:15px;
+}
+
+.modal input{
+  width:100%;
+  padding:8px;
+  margin-bottom:10px;
+  border:1px solid #ccc;
+  border-radius:4px;
+}
+
+.modal-actions{
+  text-align:right;
+}
+
+.error{
+  color:red;
+  font-size:13px;
+  margin-bottom:5px;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  background:#f4f6f9;
+  padding:30px;
+}
+
+.open-btn{
+  background:#2563eb;
+  color:#fff;
+  padding:10px 15px;
+  border:none;
+  border-radius:5px;
+}
+
+.modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.5);
+  display:none;
+  justify-content:center;
+  align-items:center;
+}
+
+.modal-box{
+  background:#fff;
+  width:90%;
+  max-width:1000px;
+  border-radius:6px;
+  padding:20px;
+}
+
+.modal-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #ddd;
+  margin-bottom:15px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+  margin-bottom:15px;
+}
+
+label{
+  font-size:13px;
+  color:#555;
+}
+
+input,select,textarea{
+  width:100%;
+  padding:8px;
+  border:1px solid #ccc;
+  border-radius:4px;
+}
+
+textarea{
+  min-height:60px;
+  margin-bottom:15px;
+}
+
+.radio{
+  display:flex;
+  gap:10px;
+}
+
+.actions{
+  display:flex;
+  justify-content:flex-end;
+  gap:10px;
+}
+
+.actions .save{
+  background:#facc15;
+  border:none;
+  padding:8px 15px;
+}
+
+
+/* style des lien  */
+
+.top-menu{
+  display:flex;
+  gap:20px;
+  border-bottom:1px solid #ddd;
+  padding:10px 0;
+}
+
+.tab-link{
+  text-decoration:none;
+  color:#555;
+  padding:10px;
+  font-weight:500;
+}
+
+.tab-link.active{
+  color:#0d6efd;
+  border-bottom:3px solid #0d6efd;
+}
+
+.tab-box{
+  display:none;
+  margin-top:20px;
+}
+
+.tab-box.active{
+  display:block;
+}
+
+/* SUIvi */
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-bottom:20px;
+}
+
+.card{
+  color:#fff;
+  padding:20px;
+  border-radius:8px;
+  text-align:center;
+}
+
+.card h2{
+  font-size:32px;
+  margin-bottom:5px;
+}
+
+.blue{ background:#0d6efd; }
+.purple{ background:#b24adf; }
+.pink{ background:#d63384; }
+
+/* STATUS TABS */
+.status-tabs{
+  margin-bottom:15px;
+}
+
+.status-tabs a{
+  margin-right:15px;
+  color:#6c757d;
+  text-decoration:none;
+  font-weight:500;
+}
+
+.status-tabs a.active{
+  color:#0d6efd;
+  border-bottom:2px solid #0d6efd;
+  padding-bottom:5px;
+}
+
+/* FILTER */
+.filter-box{
+  background:#fff;
+  padding:15px;
+  border-radius:8px;
+  box-shadow:0 2px 6px rgba(0,0,0,.08);
+}
+
+.filter-grid{
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  gap:10px;
+}
+
+.filter-grid input,
+.filter-grid select{
+  padding:8px;
+  border:1px solid #ddd;
+  border-radius:5px;
+}
+
+.btn-search{
+  background:#f0ad4e;
+  color:#fff;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.btn-refresh{
+  background:#6c757d;
+  color:#fff;
+  border:none;
+  border-radius:5px;
+}
+
+/* EMPTY */
+.empty{
+  margin-top:15px;
+  background:#e9f5ff;
+  padding:12px;
+  border-radius:6px;
+  color:#0d6efd;
+}
+
+/* style affichage les donnne de prospect */
+table{
+            width:100%;
+            border-collapse:collapse;
+            background:#fff;
+        }
+        th,td{
+            border:1px solid #ddd;
+            padding:8px;
+            text-align:center;
+        }
+        th{
+            background:#0d6efd;
+            color:white;
+        }
